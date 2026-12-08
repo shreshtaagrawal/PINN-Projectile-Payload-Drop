@@ -11,7 +11,7 @@ with drag, crosswind, gusts, rotor downwash, mount vibration, tumbling and senso
 neural networks (PINNs), with RK4 as the reference solution.
 
 **Authors:** Shreshta Agrawal, Department of Aerospace Engineering, IIT Kharagpur
-**Supervisor:** Prof. Priyam Chakraborty (research internship, 2026). The work was also presented as a course term paper.
+**Supervisor:** Prof. Priyam Chakraborty (research internship, 2026). 
 
 ---
 
